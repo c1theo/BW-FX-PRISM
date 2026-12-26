@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use BW-FX-PRISM in your research or institutional FX workflows, please cite it as below."
+title: "BW-FX-PRISM: 35-Year Zero-Leakage G10 Foreign Exchange Carry, Volatility-Managed Allocation, Meese-Rogoff Spot Forecasting, and Adaptive Conformal FX Hedging Bands (1990-2025)"
+type: software
+authors:
+  - family-names: Aslam
+    given-names: Deen
+    affiliation: "BespokeWorks AI Ltd"
+  - family-names: Coleman
+    given-names: Theo
+    affiliation: "BespokeWorks AI Ltd"
+date-released: "2026-12-26"
+version: "1.0.0"
+license: MIT
+url: "https://bespokeworks.ai"
+repository-code: "https://github.com/c1theo/BW-FX-PRISM"
+keywords:
+  - foreign exchange
+  - G10 currency carry
+  - Meese-Rogoff
+  - Moreira-Muir volatility management
+  - adaptive conformal inference
+  - international macroeconomics
+  - zero-leakage benchmark
